@@ -1,0 +1,444 @@
+{
+  "Theorem 1": [
+    {
+      "module": "Scan",
+      "line": 23,
+      "kind": "theorem",
+      "declaration": "PAP01.parameterize"
+    },
+    {
+      "module": "Scan",
+      "line": 42,
+      "kind": "theorem",
+      "declaration": "PAP01.indexing"
+    },
+    {
+      "module": "Scan",
+      "line": 393,
+      "kind": "theorem",
+      "declaration": "PAP01.allCodes"
+    },
+    {
+      "module": "Scan",
+      "line": 223,
+      "kind": "theorem",
+      "declaration": "PAP01.wordLaw"
+    },
+    {
+      "module": "Scan",
+      "line": 232,
+      "kind": "theorem",
+      "declaration": "PAP01.table45"
+    },
+    {
+      "module": "Scan",
+      "line": 242,
+      "kind": "theorem",
+      "declaration": "PAP01.table30"
+    },
+    {
+      "module": "Scan",
+      "line": 334,
+      "kind": "theorem",
+      "declaration": "PAP01.rationalSeries"
+    },
+    {
+      "module": "Scan",
+      "line": 345,
+      "kind": "theorem",
+      "declaration": "PAP01.uniqueSeries"
+    },
+    {
+      "module": "Scan",
+      "line": 353,
+      "kind": "theorem",
+      "declaration": "PAP01.scanLaw"
+    },
+    {
+      "module": "Scan",
+      "line": 371,
+      "kind": "theorem",
+      "declaration": "PAP01.boundaries"
+    },
+    {
+      "module": "Scan",
+      "line": 376,
+      "kind": "theorem",
+      "declaration": "PAP01.shiftTail"
+    },
+    {
+      "module": "Scan",
+      "line": 384,
+      "kind": "theorem",
+      "declaration": "PAP01.affineCount"
+    },
+    {
+      "module": "RandomWindow",
+      "line": 31,
+      "kind": "theorem",
+      "declaration": "PAP01.windowMass"
+    },
+    {
+      "module": "RandomWindow",
+      "line": 57,
+      "kind": "theorem",
+      "declaration": "PAP01.nested"
+    },
+    {
+      "module": "RandomWindow",
+      "line": 72,
+      "kind": "theorem",
+      "declaration": "PAP01.neverSync"
+    },
+    {
+      "module": "RandomWindow",
+      "line": 77,
+      "kind": "theorem",
+      "declaration": "PAP01.firstSync"
+    },
+    {
+      "module": "RandomWindow",
+      "line": 86,
+      "kind": "theorem",
+      "declaration": "PAP01.scanTail"
+    },
+    {
+      "module": "RandomWindow",
+      "line": 117,
+      "kind": "theorem",
+      "declaration": "PAP01.exactTail"
+    },
+    {
+      "module": "RandomWindow",
+      "line": 121,
+      "kind": "theorem",
+      "declaration": "PAP01.measK"
+    },
+    {
+      "module": "RandomWindow",
+      "line": 126,
+      "kind": "theorem",
+      "declaration": "PAP01.tailIntegral"
+    },
+    {
+      "module": "RandomWindow",
+      "line": 133,
+      "kind": "theorem",
+      "declaration": "PAP01.shiftK"
+    },
+    {
+      "module": "RandomWindow",
+      "line": 149,
+      "kind": "theorem",
+      "declaration": "PAP01.affineK"
+    },
+    {
+      "module": "Rates",
+      "line": 20,
+      "kind": "theorem",
+      "declaration": "PAP01.rootUnique"
+    },
+    {
+      "module": "Rates",
+      "line": 12,
+      "kind": "theorem",
+      "declaration": "PAP01.rootInterval"
+    },
+    {
+      "module": "SeriesLaw",
+      "line": 21,
+      "kind": "theorem",
+      "declaration": "PAP01.recA"
+    },
+    {
+      "module": "SeriesLaw",
+      "line": 32,
+      "kind": "theorem",
+      "declaration": "PAP01.recB"
+    },
+    {
+      "module": "SeriesLaw",
+      "line": 99,
+      "kind": "theorem",
+      "declaration": "PAP01.sumA"
+    },
+    {
+      "module": "SeriesLaw",
+      "line": 102,
+      "kind": "theorem",
+      "declaration": "PAP01.sumB"
+    },
+    {
+      "module": "SeriesLaw",
+      "line": 111,
+      "kind": "theorem",
+      "declaration": "PAP01.meanA"
+    },
+    {
+      "module": "SeriesLaw",
+      "line": 127,
+      "kind": "theorem",
+      "declaration": "PAP01.meanB"
+    },
+    {
+      "module": "Mean",
+      "line": 19,
+      "kind": "theorem",
+      "declaration": "PAP01.expectedK"
+    },
+    {
+      "module": "Mean",
+      "line": 34,
+      "kind": "theorem",
+      "declaration": "PAP01.probEq"
+    },
+    {
+      "module": "Mean",
+      "line": 43,
+      "kind": "theorem",
+      "declaration": "PAP01.scanRateA"
+    },
+    {
+      "module": "Mean",
+      "line": 52,
+      "kind": "theorem",
+      "declaration": "PAP01.scanRateB"
+    }
+  ],
+  "Theorem 2": [
+    {
+      "module": "Walk",
+      "line": 191,
+      "kind": "theorem",
+      "declaration": "PAP01.powers"
+    },
+    {
+      "module": "Walk",
+      "line": 216,
+      "kind": "theorem",
+      "declaration": "PAP01.perOutput"
+    },
+    {
+      "module": "Walk",
+      "line": 224,
+      "kind": "theorem",
+      "declaration": "PAP01.traceLaw"
+    },
+    {
+      "module": "Walk",
+      "line": 106,
+      "kind": "def",
+      "declaration": "PAP01.fiberEquiv"
+    },
+    {
+      "module": "Walk",
+      "line": 140,
+      "kind": "def",
+      "declaration": "PAP01.walkEquiv"
+    },
+    {
+      "module": "Spectrum",
+      "line": 8,
+      "kind": "theorem",
+      "declaration": "PAP01.sizes"
+    },
+    {
+      "module": "Reduction",
+      "line": 55,
+      "kind": "theorem",
+      "declaration": "PAP01.cpConj"
+    },
+    {
+      "module": "Spectrum",
+      "line": 14,
+      "kind": "theorem",
+      "declaration": "PAP01.spectraA"
+    },
+    {
+      "module": "Spectrum",
+      "line": 25,
+      "kind": "theorem",
+      "declaration": "PAP01.spectraB"
+    }
+  ],
+  "Theorem 3": [
+    {
+      "module": "Powers",
+      "line": 16,
+      "kind": "theorem",
+      "declaration": "PAP01.cubicRec"
+    },
+    {
+      "module": "Moments",
+      "line": 26,
+      "kind": "theorem",
+      "declaration": "PAP01.momentsA"
+    },
+    {
+      "module": "Moments",
+      "line": 45,
+      "kind": "theorem",
+      "declaration": "PAP01.momentsB"
+    },
+    {
+      "module": "Histogram",
+      "line": 16,
+      "kind": "theorem",
+      "declaration": "PAP01.cap"
+    },
+    {
+      "module": "Histogram",
+      "line": 25,
+      "kind": "theorem",
+      "declaration": "PAP01.outsideHist"
+    },
+    {
+      "module": "Histogram",
+      "line": 52,
+      "kind": "theorem",
+      "declaration": "PAP01.equations"
+    },
+    {
+      "module": "Histogram",
+      "line": 69,
+      "kind": "theorem",
+      "declaration": "PAP01.boundCubic"
+    },
+    {
+      "module": "Histogram",
+      "line": 83,
+      "kind": "theorem",
+      "declaration": "PAP01.oddA"
+    },
+    {
+      "module": "Histogram",
+      "line": 91,
+      "kind": "theorem",
+      "declaration": "PAP01.evenA"
+    },
+    {
+      "module": "Histogram",
+      "line": 112,
+      "kind": "theorem",
+      "declaration": "PAP01.allB"
+    },
+    {
+      "module": "Histogram",
+      "line": 123,
+      "kind": "theorem",
+      "declaration": "PAP01.smallA"
+    },
+    {
+      "module": "Histogram",
+      "line": 127,
+      "kind": "theorem",
+      "declaration": "PAP01.smallB"
+    }
+  ],
+  "Theorem 4": [
+    {
+      "module": "Loss",
+      "line": 8,
+      "kind": "theorem",
+      "declaration": "PAP01.lossByOutput"
+    },
+    {
+      "module": "Loss",
+      "line": 40,
+      "kind": "theorem",
+      "declaration": "PAP01.lossFormula"
+    },
+    {
+      "module": "Loss",
+      "line": 56,
+      "kind": "theorem",
+      "declaration": "PAP01.compareLoss"
+    },
+    {
+      "module": "Loss",
+      "line": 71,
+      "kind": "theorem",
+      "declaration": "PAP01.oddZero"
+    },
+    {
+      "module": "Growth",
+      "line": 9,
+      "kind": "theorem",
+      "declaration": "PAP01.pairEven"
+    },
+    {
+      "module": "Growth",
+      "line": 21,
+      "kind": "theorem",
+      "declaration": "PAP01.pairCubic"
+    },
+    {
+      "module": "Growth",
+      "line": 55,
+      "kind": "theorem",
+      "declaration": "PAP01.ratesA"
+    },
+    {
+      "module": "Growth",
+      "line": 73,
+      "kind": "theorem",
+      "declaration": "PAP01.ratesB"
+    }
+  ],
+  "Proposition 5": [
+    {
+      "module": "Affine",
+      "line": 13,
+      "kind": "theorem",
+      "declaration": "PAP01.affineLaw"
+    },
+    {
+      "module": "Affine",
+      "line": 16,
+      "kind": "theorem",
+      "declaration": "PAP01.affineCodes"
+    },
+    {
+      "module": "Affine",
+      "line": 74,
+      "kind": "theorem",
+      "declaration": "PAP01.zeroCard"
+    },
+    {
+      "module": "Affine",
+      "line": 99,
+      "kind": "theorem",
+      "declaration": "PAP01.affImage"
+    },
+    {
+      "module": "Affine",
+      "line": 103,
+      "kind": "theorem",
+      "declaration": "PAP01.affineHist"
+    },
+    {
+      "module": "Support",
+      "line": 36,
+      "kind": "theorem",
+      "declaration": "PAP01.dimKer"
+    },
+    {
+      "module": "Support",
+      "line": 138,
+      "kind": "theorem",
+      "declaration": "PAP01.degreeGCD"
+    },
+    {
+      "module": "Support",
+      "line": 166,
+      "kind": "theorem",
+      "declaration": "PAP01.affineKernel"
+    },
+    {
+      "module": "Support",
+      "line": 49,
+      "kind": "theorem",
+      "declaration": "PAP01.affineEntropy"
+    }
+  ]
+}

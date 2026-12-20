@@ -1,0 +1,21 @@
+[
+  "Scan",
+  "RandomWindow",
+  "Walk",
+  "Reduction",
+  "Pairs",
+  "Triples",
+  "Spectrum",
+  "Blocks",
+  "Powers",
+  "Moments",
+  "Histogram",
+  "Affine",
+  "Support",
+  "Rates",
+  "Loss",
+  "SeriesLaw",
+  "Mean",
+  "Growth",
+  "PublicCheck"
+]

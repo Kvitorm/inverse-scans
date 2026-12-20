@@ -1,0 +1,8 @@
+# Finite checks
+
+Run “python3 reproduce.py” in this directory. Tested with Python 3.12.16 and SymPy 1.14.0. Assertions must be enabled. The wrapper compares parsed JSON against both supplied files using a temporary directory. The calculations are deterministic, without external datasets, network access or randomness.
+
+* “python3 finite.py > new.json” uses the standard library. Each decimal rule key in finite.json maps to a family, 22 scan counts starting at length zero, a dictionary of nonlinear spectra keyed by tuple size (empty for affine or constant rules), and twelve histogram rows starting at width one. Each row counts labelled outputs with 0, 1, 2, 3 or 4 preimages. Traces run from power one to the matrix dimension, coefficients in descending degree include zeros. Integer Newton identities give 24 polynomials. Direct enumeration of 192 rule-width pairs uses the forward eight-bit table.
+* “python3 check_one_step.py new_certificates.json” uses SymPy. In certificates.json each decimal rule key gives the mask g, family, reachable nonsingleton subsets, both successor sets in label order and rational continuation functions in z. Nonlinear entries list the characteristic polynomial in t for each tuple size and the cyclic strongly connected blocks with their states and matrices. Here shift and affine denote S and L. Assertions check rational equations and factorizations, words of lengths 0 through 8 and ring widths 1 through 10.
+
+The image at site i uses i−1, i and i+1 modulo the width, including widths one and two. No rotation quotient is applied. The scan reads the most distant output first. Finite replay corroborates formulas within the stated ranges. The proofs establish the results without a cutoff.
